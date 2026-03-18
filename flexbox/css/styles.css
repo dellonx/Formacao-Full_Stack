@@ -1,0 +1,23 @@
+.flex {
+    display: flex;
+    gap: 10px;
+    background-color: #c7c7c7;
+    margin-bottom: 10px;
+}
+
+.flex-column {
+    background-color: rgba(156, 156, 156, 0.133);
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.wrap {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.box {
+    height: 30px;
+    width: 33%;
+    border: solid 2px red;
+}
